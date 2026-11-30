@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.16.5** | 30‑11‑2026 | Correo saliente en filas, con la conexión por contraseña plegada y paso a paso. Los botones que borran, quitan o desconectan, en rojo. |
 | **1.16.4** | 29‑11‑2026 | Con el panel lateral plegado, iconos en círculos iguales, sin filas a cero, y los nombres al pasar el ratón se ven enteros. |
 | **1.16.3** | 26‑11‑2026 | El tutorial explica la ficha del negocio y la Agenda con un ejemplo. El guion nuevo llega a cualquier guion de fábrica de antes y a los negocios abiertos. «Búsqueda» en toda la app y nada se arrastra. |
 | **1.16.2** | 25‑11‑2026 | Guiones de llamada reescritos con un tono profesional; los negocios sin llamar reciben el nuevo. «Prospección» pasa a «Búsqueda», Leads avisa de los nuevos al acabar y las ciudades salen de más a menos habitantes. |
