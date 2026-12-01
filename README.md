@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.16.8** | 01‑12‑2026 | «Ahora» se reajusta al salir de pantalla completa y al plegar y desplegar el panel. |
 | **1.16.7** | 01‑12‑2026 | «Ahora» cabe siempre entero en el menú. Una suscripción llevada a otro ordenador se apaga en el de antes en horas. |
 | **1.16.6** | 01‑12‑2026 | Pasada de diseño: rótulos en minúscula, la pestaña activa sin brillo, fondo liso y sin destellos. «Reseñas» en vez de «Rating». |
 | **1.16.5** | 30‑11‑2026 | Correo saliente en filas, con la conexión por contraseña plegada y paso a paso. Los botones que borran, quitan o desconectan, en rojo. |
