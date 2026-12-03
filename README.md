@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.16.11** | 03‑12‑2026 | La pantalla de activación, con la mitad de texto y la flecha de la app en sus plegables. |
 | **1.16.10** | 03‑12‑2026 | La comprobación de webs busca también sin comillas, y el repaso de fondo ya no repite cada hora los que no puede comprobar. |
 | **1.16.9** | 02‑12‑2026 | El tiempo que queda es el de la búsqueda entera, baja segundo a segundo y en la cola da el total. |
 | **1.16.8** | 01‑12‑2026 | «Ahora» se reajusta al salir de pantalla completa y al plegar y desplegar el panel. |
