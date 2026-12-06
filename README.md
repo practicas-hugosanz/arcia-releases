@@ -113,6 +113,12 @@ sigue funcionando igual.
 De la más reciente a la más antigua. Cada versión tiene sus notas completas en
 **[Releases](../../releases)**.
 
+### Arcia 1.17
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **1.17.0** | 07‑12‑2026 | Logo nuevo, y la ficha y Llamar dicen cuántos negocios del mismo tipo hay a menos de 1 km. |
+
 ### Arcia 1.16
 
 | Versión | Fecha | Qué cambia |
