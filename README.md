@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.2** | 07‑12‑2026 | Icono nuevo en Windows: el logo en blanco sobre un cuadrado cian con las esquinas redondeadas. |
 | **1.17.1** | 07‑12‑2026 | Menos colores en pantalla y una ficha más despejada alrededor del correo y de su web. |
 | **1.17.0** | 07‑12‑2026 | Logo nuevo, y la ficha y Llamar dicen cuántos negocios del mismo tipo hay a menos de 1 km. |
 
