@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.6** | 08‑12‑2026 | Los avisos de la esquina se apilan en vez de taparse y tienen un aspecto más limpio; filas y botones más sobrios. |
 | **1.17.5** | 08‑12‑2026 | Los avisos para confirmar y los desplegables salen encima de cualquier ventana, y Escape cierra solo lo de delante. |
 | **1.17.4** | 08‑12‑2026 | Plantillas de correo con el asunto y el texto en una caja y los datos resaltados; campos vacíos con ejemplos genéricos. |
 | **1.17.3** | 07‑12‑2026 | Junto al reloj sale solo el logo, en blanco o en negro según la barra de tareas. |
