@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.4** | 08‑12‑2026 | Plantillas de correo con el asunto y el texto en una caja y los datos resaltados; campos vacíos con ejemplos genéricos. |
 | **1.17.3** | 07‑12‑2026 | Junto al reloj sale solo el logo, en blanco o en negro según la barra de tareas. |
 | **1.17.2** | 07‑12‑2026 | Icono nuevo en Windows: el logo en blanco sobre un cuadrado cian con las esquinas redondeadas. |
 | **1.17.1** | 07‑12‑2026 | Menos colores en pantalla y una ficha más despejada alrededor del correo y de su web. |
