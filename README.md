@@ -116,8 +116,8 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 ### Arcia 1.17
 
 | Versión | Fecha | Qué cambia |
-| **1.17.7** | 09- | El logo del reloj sigue el modo de Windows, icono más grande, cursor de mano, ficha más clara y errores de Google que caben en su aviso. |
 |---|---|---|
+| **1.17.7** | 09‑12‑2026 | El logo del reloj sigue el modo de Windows, icono más grande, cursor de mano, ficha más clara y errores de Google que caben en su aviso. |
 | **1.17.6** | 08‑12‑2026 | Los avisos de la esquina se apilan en vez de taparse y tienen un aspecto más limpio; filas y botones más sobrios. |
 | **1.17.5** | 08‑12‑2026 | Los avisos para confirmar y los desplegables salen encima de cualquier ventana, y Escape cierra solo lo de delante. |
 | **1.17.4** | 08‑12‑2026 | Plantillas de correo con el asunto y el texto en una caja y los datos resaltados; campos vacíos con ejemplos genéricos. |
