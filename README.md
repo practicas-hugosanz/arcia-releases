@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.8** | 09‑12‑2026 | Las confirmaciones van en una frase, y «bajas» se dice con palabras: quien pidió no ser contactado. |
 | **1.17.7** | 09‑12‑2026 | El logo del reloj sigue el modo de Windows, icono más grande, cursor de mano, ficha más clara y errores de Google que caben en su aviso. |
 | **1.17.6** | 08‑12‑2026 | Los avisos de la esquina se apilan en vez de taparse y tienen un aspecto más limpio; filas y botones más sobrios. |
 | **1.17.5** | 08‑12‑2026 | Los avisos para confirmar y los desplegables salen encima de cualquier ventana, y Escape cierra solo lo de delante. |
