@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.11** | 10‑12‑2026 | Activación con menos texto, porcentajes de Resultados que dicen de cuántos son y textos más cortos en toda la app. |
 | **1.17.10** | 10‑12‑2026 | Tutorial bien encuadrado, ventana de bases más clara y desplegables más anchos. Quitar la licencia ya no se deshace sola al reiniciar. |
 | **1.17.9** | 10‑12‑2026 | Leads más ordenado: filtros en columnas, menús más anchos y la barra de marcados en una fila. «Por qué se apartaron» con barras, y «en segundo plano» en vez de «junto al reloj». |
 | **1.17.8** | 09‑12‑2026 | Las confirmaciones van en una frase, y «bajas» se dice con palabras: quien pidió no ser contactado. |
