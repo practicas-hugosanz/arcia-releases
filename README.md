@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.13** | 13‑12‑2026 | Ajustes y el resto de la app con menos descripciones, barra de desplazamiento sin cortes en las esquinas y buscador de Ajustes que abre lo plegado. |
 | **1.17.12** | 13‑12‑2026 | «Quién te da más citas» en Resultados, nichos y ciudades con los contactados, cifras del menú al momento y menos textos. |
 | **1.17.11** | 10‑12‑2026 | Activación con menos texto, porcentajes de Resultados que dicen de cuántos son y textos más cortos en toda la app. |
 | **1.17.10** | 10‑12‑2026 | Tutorial bien encuadrado, ventana de bases más clara y desplegables más anchos. Quitar la licencia ya no se deshace sola al reiniciar. |
