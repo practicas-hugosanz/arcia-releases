@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.17** | 15‑12‑2026 | Textos más claros en toda la app, la primera búsqueda más sencilla y el logo animado solo al abrir Arcia del todo. |
 | **1.17.16** | 14‑12‑2026 | El panel lateral se pliega sin que salten los iconos, el logo animado sale cada vez que abres Arcia y «Quién te da más citas» más claro. |
 | **1.17.15** | 14‑12‑2026 | Cambiar de base y buscar sin chocar con el repaso de fondo, bases de equipo mejor sincronizadas y calendario y reloj propios. |
 | **1.17.14** | 14‑12‑2026 | «Lo que te falta por buscar» a pantalla completa, Búsqueda más clara, cargas que no se paran al cambiar de pantalla y logo animado al abrir. |
