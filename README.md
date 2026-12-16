@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.19** | 16‑12‑2026 | Arcia te pregunta por cuánto has vendido, puedes pegar el enlace de tu propia muestra y las opciones de Ajustes se abren y se cierran. |
 | **1.17.18** | 15‑12‑2026 | La ficha te enseña el correo antes de enviarlo, los avisos ya no tapan los botones de Llamar y los nombres se leen enteros en «Web mala». |
 | **1.17.17** | 15‑12‑2026 | Textos más claros en toda la app, la primera búsqueda más sencilla y el logo animado solo al abrir Arcia del todo. |
 | **1.17.16** | 14‑12‑2026 | El panel lateral se pliega sin que salten los iconos, el logo animado sale cada vez que abres Arcia y «Quién te da más citas» más claro. |
