@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.20** | 16‑12‑2026 | «Interesado» te pregunta cuándo volver a llamar, corregir el resultado de una llamada ya no cuenta dos y Arcia se actualiza también desde el icono junto al reloj. |
 | **1.17.19** | 16‑12‑2026 | Arcia te pregunta por cuánto has vendido, puedes pegar el enlace de tu propia muestra y las opciones de Ajustes se abren y se cierran. |
 | **1.17.18** | 15‑12‑2026 | La ficha te enseña el correo antes de enviarlo, los avisos ya no tapan los botones de Llamar y los nombres se leen enteros en «Web mala». |
 | **1.17.17** | 15‑12‑2026 | Textos más claros en toda la app, la primera búsqueda más sencilla y el logo animado solo al abrir Arcia del todo. |
