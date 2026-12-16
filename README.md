@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.17.22** | 16‑12‑2026 | «Anotar llamada» te pregunta cómo ha ido y se puede deshacer, y los interesados guardan una nota junto a la fecha. |
 | **1.17.21** | 16‑12‑2026 | Corrige o borra llamadas del historial, retoca el correo de un negocio antes de enviarlo y ve tus plantillas como las recibe un cliente. |
 | **1.17.20** | 16‑12‑2026 | «Interesado» te pregunta cuándo volver a llamar, corregir el resultado de una llamada ya no cuenta dos y Arcia se actualiza también desde el icono junto al reloj. |
 | **1.17.19** | 16‑12‑2026 | Arcia te pregunta por cuánto has vendido, puedes pegar el enlace de tu propia muestra y las opciones de Ajustes se abren y se cierran. |
