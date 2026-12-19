@@ -113,11 +113,17 @@ sigue funcionando igual.
 De la más reciente a la más antigua. Cada versión tiene sus notas completas en
 **[Releases](../../releases)**.
 
+### Arcia 1.18
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **1.18.1** | 19‑12‑2026 | Un negocio en secuencia ya no puede recibir dos veces el primer correo, y WhatsApp llega a Hoy, Leads y la Agenda. |
+| **1.18.0** | 17‑12‑2026 | Empieza escribiendo en vez de llamando: abre el WhatsApp del negocio con el mensaje preparado y ofrece una muestra, sin pedir reunión. |
+
 ### Arcia 1.17
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
-| **1.18.0** | 17‑12‑2026 | Empieza escribiendo en vez de llamando: abre el WhatsApp del negocio con el mensaje preparado y ofrece una muestra, sin pedir reunión. |
 | **1.17.22** | 16‑12‑2026 | «Anotar llamada» te pregunta cómo ha ido y se puede deshacer, y los interesados guardan una nota junto a la fecha. |
 | **1.17.21** | 16‑12‑2026 | Corrige o borra llamadas del historial, retoca el correo de un negocio antes de enviarlo y ve tus plantillas como las recibe un cliente. |
 | **1.17.20** | 16‑12‑2026 | «Interesado» te pregunta cuándo volver a llamar, corregir el resultado de una llamada ya no cuenta dos y Arcia se actualiza también desde el icono junto al reloj. |
