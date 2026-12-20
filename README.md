@@ -113,6 +113,12 @@ sigue funcionando igual.
 De la más reciente a la más antigua. Cada versión tiene sus notas completas en
 **[Releases](../../releases)**.
 
+### Arcia 1.19
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **1.19.0** | 20‑12‑2026 | WhatsApp en las secuencias, «Contactados» en Resultados y un recordatorio si un correo se queda sin respuesta. |
+
 ### Arcia 1.18
 
 | Versión | Fecha | Qué cambia |
