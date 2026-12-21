@@ -113,6 +113,12 @@ sigue funcionando igual.
 De la más reciente a la más antigua. Cada versión tiene sus notas completas en
 **[Releases](../../releases)**.
 
+### Arcia 1.20
+
+| Versión | Fecha | Qué cambia |
+|---|---|---|
+| **1.20.0** | 21‑12‑2026 | La IA de Arcia: se descarga una vez y adapta el guion, el correo y «Qué ofrecerle» en tu ordenador, gratis y sin clave. Y el instalador, en español. |
+
 ### Arcia 1.19
 
 | Versión | Fecha | Qué cambia |
