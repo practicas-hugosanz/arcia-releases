@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.20.2** | 21‑12‑2026 | La IA de Arcia, entrenada otra vez: frases más concretas y menos repetidas, y una frase del oficio en el primer WhatsApp. |
 | **1.20.1** | 21‑12‑2026 | La IA de Arcia responde antes, adapta también cinco guiones de servicio, y lo que no sabe hacer lo hace otra IA con tu clave sin cambiar la que usas. |
 | **1.20.0** | 21‑12‑2026 | La IA de Arcia: se descarga una vez y adapta el guion, el correo y «Qué ofrecerle» en tu ordenador, gratis y sin clave. Y el instalador, en español. |
 
