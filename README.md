@@ -117,6 +117,7 @@ De la más reciente a la más antigua. Cada versión tiene sus notas completas e
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.20.4** | 21‑12‑2026 | Búsqueda, Hoy, Resultados, bases y Ajustes, repasados: las búsquedas semanales se ven y se reintentan, las bases eliminadas se recuperan, la agenda de hoy por horas y resultados comparados con el mes anterior. |
 | **1.20.3** | 21‑12‑2026 | «Qué ofrecerle» con IA marca las casillas del presupuesto, y lo que escribe la IA en los correos ya no se pierde. |
 | **1.20.2** | 21‑12‑2026 | La IA de Arcia, entrenada otra vez: frases más concretas y menos repetidas, y una frase del oficio en el primer WhatsApp. |
 | **1.20.1** | 21‑12‑2026 | La IA de Arcia responde antes, adapta también cinco guiones de servicio, y lo que no sabe hacer lo hace otra IA con tu clave sin cambiar la que usas. |
